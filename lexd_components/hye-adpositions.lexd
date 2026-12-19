@@ -1,0 +1,240 @@
+
+#!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+#!!!  M O R P H O T A C T I C S  !!!
+#!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+# Adpositions from Hagopian grammar
+
+########################################
+########################################
+########################################
+### ADPOSITION PARADIGMS
+########################################
+########################################
+########################################
+########################################
+
+# All the adpositions
+PATTERNS
+TruePreposition
+TruePrepositionVary
+TruePostposition
+TruePostpositionVary
+DerivedPostposition
+DerivedPostpositionVary
+FrozenPreposition
+FrozenPrepositionVary
+FrozenPostposition
+FrozenPostpositionVary
+
+#Declinable postpositions are computed in the nouns paradigm file
+
+
+
+##############
+##############
+##############
+#### Prepositions Pronoun morphemes
+##############
+##############
+
+
+### Based on Hagopian 2007 page 368
+
+LEXICON TruePreposition
+#Does not decline, always a preposition
+ի<pr>:ի
+իբր<pr>:իբր
+իբրև<pr>:իբրև
+մինչև<pr>:մինչև
+առանց<pr>:առանց
+դեպի<pr>:դեպի
+դեպ<pr>:դեպ
+ըստ<pr>:ըստ
+վասն<pr>:վասն
+զկնի<pr>:զկնի #maybe
+կնի<pr>:կնի #maybe
+մակ<pr>:մակ # maybe
+ընդ<pr>:ընդ  
+նդ<pr>:նդ
+առ<pr>:առ
+
+LEXICON TruePrepositionVary
+#True prepositions (doesn't decline) but can sometimes be a postposition
+բացի<pr>:բացի
+բացի<post>:բացի
+փոխանակ<pr>:փոխանակ
+փոխանակ<post>:փոխանակ
+փոխան<pr>:փոխան
+փոխան<post>:փոխան
+# բացի<post>:բացի
+# փոխանակ<post>:փոխանակ
+
+LEXICON TruePostposition
+#Does not decline, always a postposition
+
+ի\ բուն<post>:ի\ բուն
+ի\ վար<post>:ի\ վար
+ի\ վեր<post>:ի\ վեր
+միջև<post>:միջև
+քան<post>:քան
+համար<post>:համար
+պես<post>:պես
+թարց<post>:թարց  # maybe
+զերթ<post>:զերթ   # maybe
+զերդ<post>:զերդ  # maybe
+ձեռամբ<post>:ձեռամբ #maybe
+ձեռոք<post>:ձեռոք #maybe
+հանգույն<post>:հանգույն # maybe
+
+LEXICON TruePostpositionVary
+#Does not decline, can sometimes be a preposition
+
+համեմատ<pr>:համեմատ
+համեմատ<post>:համեմատ
+հանդեպ<pr>:հանդեպ
+հանդեպ<post>:հանդեպ
+փոխարեն<pr>:փոխարեն
+փոխարեն<post>:փոխարեն
+փոխարեն<pr><px1sg>:փոխարենս
+փոխարեն<post><px1sg>:փոխարենս
+փոխարեն<pr><px2sg>:փոխարենդ
+փոխարեն<post><px2sg>:փոխարենդ
+
+
+
+LEXICON DerivedPostposition
+#True postpositions, don't decline, derived from nouns or verbs or adjectives
+միասին<post>:միասին
+տեղը<post><def>:տեղը
+տեղը<post><px1sg>:տեղս
+տեղը<post><px2sg>:տեղդ
+չափ<post>:չափ
+անդին<post>:անդին
+զատ<post>:զատ
+հետո<post>:հետո
+նման<post>:նման
+կախ<post>:կախ
+մեկտեղ<post>:մեկտեղ
+
+LEXICON DerivedPostpositionVary
+#don't decline, derived from nouns or verbs or adjectives, can sometimes be preposition
+
+համաձայն<pr>:համաձայն
+համաձայն<post>:համաձայն
+անկախ<pr>:անկախ
+անկախ<post>:անկախ
+ավելի<pr>:ավելի
+ավելի<post>:ավելի #reassigned
+նվազ<pr>:նվազ
+նվազ<post>:նՎազ #reassigned
+պակաս<pr>:պակաս
+պակաս<post>:պակաս
+հակառակ<pr>:հակառակ
+հակառակ<post>:հակառակ
+վերջ<pr>:վերջ
+վերջ<post>:վերջ
+
+LEXICON FrozenPreposition
+#True prepositions, don't decline, frozem from nouns or verbs or adjectives
+նկատմամբ<pr>:նկատմամբ
+բաղդատած<pr>:բաղդատած
+բաղդատմամբ<pr>:բաղդատմամբ
+կախյալ<pr>:կախյալ
+կախված<pr>:կախված
+չհաշված<pr>:չհաշված  
+նկատի\ չառած<pr>:նկատի\ չառած
+ընդմեջ<pr>:ընդմեջ #in my judgment, preposition is frozen, while postposition takes ablative
+ընդդիմական<pr>:ընդդիմական
+ընդձեռն<pr>:ընդձեռն
+առընթեր<pr>:առընթեր
+ընթեր<pr>:ընթեր
+յաղագս<pr>:յաղագս
+ընդդեմ<pr>:ընդդեմ
+
+
+LEXICON FrozenPrepositionVary
+#don't decline, frozen from nouns or verbs or adjectives, can sometimes be postposition
+
+հանդերձ<pr>:հանդերձ
+հանդերձ<post>:հանդերձ 
+նայած<pr>:նայած
+նայած<post>:նայած
+նայելով<pr>:նայելով
+նայելով<post>:նայելով
+
+LEXICON FrozenPostposition
+#True postpositions, don't decline, frozem from nouns or verbs or adjectives
+#I removed some of these because I can decline them
+մասին<post><def>:մասին
+մասին<post><px1sg>:մասիս
+մասին<post><px2sg>:մասիդ
+
+
+առթիւ<post>:առթիւ
+չափով<post>:չափով
+սկսյալ<post>:սկսյալ
+սկսած<post>:սկսած
+
+LEXICON FrozenPostpositionVary
+#don't decline, frozen from nouns or verbs or adjectives, can sometimes be preposition
+շնորհիվ<pr>:շնորհիվ
+շնորհիվ<post>:շնորհիվ
+հանդիման<pr>:հանդիման
+հանդիման<post>:հանդիման
+
+LEXICON DeclinablePostposition
+#Take case and plural and substantive
+առջև<post>:առջև
+դեմ<post>:դեմ
+մեջ<post>:մեջ
+վրա<post>:վրա
+մերձ<post>:մերձ
+վերա<post>:վերա
+տակ<post>:տակ
+քով<post>:քով
+մոտ<post>:մոտ
+հետ<post>:հետ
+յետ<post>:յետ #maybe
+
+դիմաց<post>:դիմաց  # reassigned from Hagopian
+
+միջոցով<post>:միջոցով #This block was reassigned from True postpositions because I can decline them
+միջոցավ<post>:միջոցավ
+վերաբերյալ<post>:վերաբերյալ
+պատճառով<post>:պատճառով
+պատճառավ<post>:պատճառավ
+նպատակավ<post>:նպատակավ
+
+ընդմեջ<post>:ընդմեջ #postposition form takes case in my judgments; added from corpus
+# Also include adverbal postpositions
+առաջ<post>:առաջ
+ատեն<post>:ատեն
+ետև<post>:ետև
+ետք<post>:ետք
+դուրս<post>:դուրս
+վեր<post>:վեր
+վերև<post>:վերև
+վար<post>:վար
+հեռու<post>:հեռու
+շուրջ<post>:շուրջ
+մեջտեղ<post>:մեջտեղ
+ներս<post>:ներս
+ներքև<post>:ներքև
+
+
+
+
+
+
+#! Resources:
+#! https://wiki.apertium.org/wiki/Starting_a_new_language_with_HFST#Lexicon
+#! https://wiki.apertium.org/wiki/Lttoolbox_and_lexc
+#! https://wiki.apertium.org/wiki/Apertium-specific_conventions_for_lexc
+#! https://kitwiki.csc.fi/twiki/bin/view/KitWiki/HfstHome
+#! https://github.com/hfst/
+#! http://www.cis.upenn.edu/~cis639/docs/lexc.html
+#! https://wiki.apertium.org/wiki/Hfst
+
+
+

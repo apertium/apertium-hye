@@ -1,0 +1,337 @@
+
+################################
+#### Lexicon of other elements from Kouyoumdjian's dictionary "A comprehensive dictionary Armenian-English"
+#### Includes
+####  * Interjections
+####  * Letters
+####  * Conjunctions
+####  * Other particles
+
+#### TOO DO figure out subclasses of conjunctions, like coordinating vs subjunctive
+
+PATTERNS
+Interjection [<ij>:]
+LowerCaseLetter [<min>:]
+UpperCaseLetter [<maj>:]
+Conjunction [<conj>:]
+OtherParticles [<particle>:]
+DeclDeclinableInterjection
+ForeignPhrases [<foreign>:]
+Barbarisms
+
+PATTERN DeclDeclinableInterjection
+#Declined interjections are computed in the noun paradigms file
+DeclinableInterjection [<ij>:]
+DeclinableInterjection [<ij>:]
+
+LEXICON DeclinableInterjection
+այո:այո 
+ոչ:ոչ 
+
+
+LEXICON Interjection
+հեռի:հեռի # ՜
+իցիվ:իցիվ # had ՜
+հապա:հապա 
+Ա:Ա # had ՜
+Աա:Ա{՜}ա{՜} # had ՜
+սուս:սուս # had ՜
+ախ:ախ 
+բաբե:բաբե # had ՜, բաբէ:բա{՜}բէ # had ՜
+երնէկ:երնէկ # had ՜
+ապրի:ապրի # ՛
+ապրես:ապրես # ՛
+ահ:ահ 
+աղե:աղե 
+օֆ:օֆ  # had օ՜ֆ
+այ:այ 
+ա:ա # had ՜
+օ:օ # had ՜
+անկցի:անկցի 
+ավաղ:ավաղ # had ՜
+ափսոս:ափսոս 
+բա:բա # had ՛ 
+բեհ:բեհ 
+եղուկ:եղուկ 
+երանի:երանի 
+էհ:էհ 
+լեր:լեր 
+լռի:լռի # had ՜
+ծո:ծո # had ՜
+կա:կա 
+կեցցեն:կեցցեն # had ՜
+կեցցես:կեցցես # had ՜
+հա:հա 
+հայ:հայ 
+հե:հե 
+հովա:հովա 
+հուռա:հուռա
+ոհ:ոհ 
+ով:ով # had ՜
+ուռա:ուռա 
+վախվախ:վա{՜}խվա{՜}խ # had ՜
+վահ:վահ # had ՜
+վայ:վայ # had ՜
+վաշ:վաշ 
+փարգաստ:փարգաստ 
+փու:փու 
+քավ:քավ 
+օխ:օխ 
+օն:օն 
+քա:քա # had ՛ 
+քավլիցի:քավլիցի # reassigned from adverb
+քավ\ լիցի:քավ\ լիցի
+լիցի:լիցի
+
+LEXICON LowerCaseLetter
+ա:ա
+բ:բ
+գ:գ
+դ:դ
+ե:ե
+զ:զ
+է:է
+ը:ը
+թ:թ
+ժ:ժ
+ի:ի
+լ:լ
+խ:խ
+ծ:ծ
+կ:կ
+հ:հ
+ձ:ձ
+ղ:ղ
+ճ:ճ
+մ:մ
+յ:յ
+ն:ն
+շ:շ
+ո:ո
+չ:չ
+պ:պ
+ջ:ջ
+ռ:ռ
+ս:ս
+վ:վ
+տ:տ
+ր:ր
+ց:ց
+ւ:ւ
+փ:փ
+ք:ք
+օ:օ
+ֆ:ֆ
+և:և
+
+LEXICON UpperCaseLetter
+Ա:Ա
+Բ:Բ
+Գ:Գ
+Դ:Դ
+Ե:Ե
+Զ:Զ
+Է:Է
+Ը:Ը
+Թ:Թ
+Ժ:Ժ
+Ի:Ի
+Լ:Լ
+Խ:Խ
+Ծ:Ծ
+Կ:Կ
+Հ:Հ
+Ձ:Ձ
+Ղ:Ղ
+Ճ:Ճ
+Մ:Մ
+Յ:Յ
+Ն:Ն
+Շ:Շ
+Ո:Ո
+Չ:Չ
+Պ:Պ
+Ջ:Ջ
+Ռ:Ռ
+Ս:Ս
+Վ:Վ
+Տ:Տ
+Ր:Ր
+Ց:Ց
+Ւ:Ւ
+Փ:Փ
+Ք:Ք
+Օ:Օ
+Ֆ:Ֆ
+
+LEXICON Conjunction
+հապա:հապա  #reassigned
+գոնե:գոնե  #reassigned
+գուցե:գուցե  #reassigned
+այնուհետև:այնուհետև  #reassigned
+այսուհետև:այսուհետև  #reassigned
+զիարդ:զիարդ # had ՞
+իսկ:իսկ
+ուստի:ուստի
+այլ:այլ
+ուրեմն:ուրեմն
+ի:ի
+զի:զի
+թե:թե
+կամ:կամ
+գեթ:գեթ
+և:և
+քան:քան
+բայց:բայց
+մինչ:մինչ
+քանզի:քանզի
+որպես:որպես
+որպեսզի:որպեսզի  # Treated as a phrase in Kouyoumdjian
+եթե:եթե
+դեկուզ:դեկուզ
+թեպետ:թեպետ
+սակայն:սակայն
+որովհետև:որովհետև
+որտև:որտև # added as colloquial form
+քանի\ որ:քանի\ որ #added because not compositional
+թեպետև:թեպետև
+ու:ու
+վասնզի:վասնզի
+վասն\ զի:վասն\ զի
+վասնորո:վասնորո
+այլև:այլև
+այսինքն:այսինքն
+այնունի:այնունի
+հորժամ:հորժամ
+անգամ:անգամ
+թեև:թեև
+ալ:ալ
+էլ:էլ
+միթե:միթե # had ՞
+այնուամենայնիւ:այնուամենայնիւ
+թեկուզ:թեկուզ
+
+LEXICON OtherParticles
+#These are 'prepositons' or 'particles' from Kouyoumdjian 1970
+# which are common enough to add
+ահա:ահա 
+ահավադիկ:ահավադիկ
+ահավանիկ:ահավանիկ
+ահավասիկ:ահավասիկ 
+թող:թող
+և\ այլն:և\ այլն
+ևայլն:ևայլն
+ևն:ևն
+արդյոք:արդյոք 
+ապա:ապա
+
+LEXICON ForeignPhrases
+#A lot of these are biblical
+Օրթի:Օրթի
+յԱստուծոյ:յԱստուծոյ
+յանուանէ:յանուանէ
+Ողորմեա:Ողորմեա
+պռօսխումը:պռօսխումը
+գտանին:գտանին
+գրեսցուք:գրեսցուք
+
+PATTERN Barbarisms
+BarbaricLetter+ [<barb>:]
+
+LEXICON BarbaricLetter
+A
+B
+C
+Ç
+D
+E
+É
+F
+G
+H
+I
+Ï
+J
+K
+L
+M
+N
+O
+Ø
+P
+Q
+R
+S
+T
+U
+Ü
+V
+W
+X
+Y
+Z
+a
+b
+c
+ç
+d
+e
+é
+f
+g
+h
+i
+ï
+j
+k
+l
+m
+n
+o
+ø
+p
+q
+r
+s
+t
+u
+ü
+v
+w
+x
+y
+z
+ا
+آ
+أ
+ؤ
+إ
+ئ
+ب
+ة
+ت
+ث
+ج
+ح
+خ
+د
+ذ
+ر
+ز
+س
+ش
+ص
+ض
+ط
+ظ
+ع
+غ
+ف
+ق
+ك
+ل
+م
+ن
+ه
+و
+ي
