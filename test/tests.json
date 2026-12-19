@@ -1,6 +1,10 @@
 {
-  "analysis": {
-    "input": "analysis-input.txt",
-    "mode": "hye-morph"
-  }
+    "analysis": {
+        "input": "analysis-input.txt",
+        "mode": "hye-disam"
+    },
+    "generation": {
+        "input": "generation-input.txt",
+        "mode": "hye-gener"
+    }
 }

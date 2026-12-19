@@ -1,0 +1,223 @@
+
+
+#######
+######
+######
+### Digits, acronyms/abbreviations, and stranded suffixes
+
+PATTERNS
+
+#Just digits and numbers in numerical form
+DigitNumbers [<num>:]
+
+# Abbreviations for titles like պր. Mr.
+AbbreviationTitles [:.]  [<abbr>:]
+AbbreviationTitles   [<abbr>:]  # Dir/LR - analyse without the period but don't generate
+
+# Numbers with abbreviations like  km
+AbbreviationNumbers [<abbr>:]
+DigitNumbers [:-]    AbbreviationNumbers [<num><abbr>:]
+DigitNumbers      AbbreviationNumbers [<num><abbr>:]     # Dir/LR - analyse without the - but don't generate
+
+# Numbers with inflection suffixes like 100-էն 
+DigitNumbers [:-] [<num>:] StrandedAffixes 
+DigitNumbers [<num>:] StrandedAffixes    # Dir/LR - analyse without the - but don't generate
+
+# Numbers with the ordinal suffix
+DigitNumbers [:-] [<num><ord>:րդ] Def?
+DigitNumbers [<num><ord>:րդ] Def?  # Dir/LR - analyse without the - but don't generate
+
+# Abbreviations that can take stranded inflection
+
+AbbreviationDeclinable  [<abbr>:]  ([:-] StrandedAffixes)?
+AbbreviationDeclinable   [<abbr>:] StrandedAffixes     # Dir/LR - analyse without the - but don't generate
+
+# Other
+AbbreviationOtherUndec [<abbr>:]
+
+
+PATTERN StrandedAffixes
+# These are inflectional suffixes that are added on top of numbers and abbreviations
+# They're just copies of nominal inflection suffixes like Def, PL, Case, etc. 
+# I made them separate copies because there's a lot of glitches with stranded affixes because of tokenization problems
+StrandedAffixDefSchwa|StrandedAffixPoss
+StrandedAffixCaseRegI|StrandedAffixCaseOblique (StrandedAffixDefEither|StrandedAffixPoss)?
+[:յ] StrandedAffixCaseRegI|StrandedAffixCaseOblique (StrandedAffixDefEither|StrandedAffixPoss)? # Dir/LR in case glide epenthesis after a pronounced vowel like 2-յէ
+StrandedAffixPL (StrandedAffixCaseRegU|StrandedAffixCaseOblique)? (StrandedAffixDefEither|StrandedAffixPoss)?
+
+LEXICON AbbreviationNumbers
+# These are abbreviations that go after numbers
+# Like abbreviations for dates and measures
+թթ:թթ
+թ:թ
+քմ:քմ
+մմ:մմ
+մլն:մլն
+սմ:սմ
+կր:կր
+դդ:դդ
+կմ:կմ
+հզ:հզ
+մկ:մկ
+քկ:քկ
+ԺԳ:ԺԳ
+ԺԴ:ԺԴ
+ԺԵ:ԺԵ
+ԺԶ:ԺԶ
+ԺԸ:ԺԸ
+ԺԹ:ԺԹ
+ծն:ծն
+
+LEXICON AbbreviationOtherUndec
+անգլ:անգլ
+լատ:լատ
+յուն:յուն
+վրաց:վրաց
+ֆր:ֆր
+
+ավ:ավ  # from EANC, didnt check meaning
+բժշկ:բժշկ  # from EANC, didnt check meaning
+գերմ:գերմ  # from EANC, didnt check meaning
+գիտ:գիտ  # from EANC, didnt check meaning
+դդ:դդ  # from EANC, didnt check meaning
+լատ:լատ  # from EANC, didnt check meaning
+կյ:կյ  # from EANC, didnt check meaning
+համկկ:համկկ  # from EANC, didnt check meaning
+հռ:հռ  # from EANC, didnt check meaning
+մլրդ:մլրդ  # from EANC, didnt check meaning
+նո:նո  # from EANC, didnt check meaning
+պատմ:պատմ  # from EANC, didnt check meaning
+վրկ:վրկ  # from EANC, didnt check meaning
+փօկ:փօկ  # from EANC, didnt check meaning
+քիմ:քիմ  # from EANC, didnt check meaning
+ֆրանս:ֆրանս  # from EANC, didnt check meaning
+
+LEXICON AbbreviationDeclinable
+# These are abbreviations that stand in as nouns, and which can be declined
+# Like ՀՀ-ի where 
+ԱԳ:ԱԳ
+ԱԳՆ:ԱԳՆ
+ԳՄ:ԳՄ
+ԵԱՀԿ:ԵԱՀԿ
+ՀՀ:ՀՀ
+ՀՄԸՄ:ՀՄԸՄ
+ԳԱ:ԳԱ
+ԳԱԱ:ԳԱԱ
+ԵՈՒՆԵՍՔՕ:ԵՈՒՆԵՍՔՕ
+ԵՊՀ:ԵՊՀ
+ԼՂՀ:ԼՂՀ
+ԽՍՀ:ԽՍՀ
+ԽՍՀՄ:ԽՍՀՄ
+ՀԲԸՄ:ՀԲԸՄ
+ՀԽՍՀ:ՀԽՍՀ
+ՄՈԿ:ՄՈԿ
+ՀՅ:ՀՅ
+ՀՅԴ:ՀՅԴ
+ՀՕՄ:ՀՕՄ
+ԱԹՍ:ԱԹՍ
+ԳՇ:ԳՇ
+ԶՈՒ:ԶՈՒ
+ԻՒՆԵՍՔՕ:ԻՒՆԵՍՔՕ
+ԼՂ:ԼՂ
+ԿԳՄՍ:ԿԳՄՍ
+ԿԿ:ԿԿ
+ՀԱՊԿ:ՀԱՊԿ
+ՆԱԹՕ:ՆԱԹՕ
+ՊՆ:ՊՆ
+ՌԴ:ՌԴ
+ՍԴ:ՍԴ
+ՍՕԽ:ՍՕԽ
+ՔԱՍԱՏ:ՔԱՍԱՏ
+
+ՄԱԿ:ՄԱԿ
+
+ար:ար # from EANC, didnt check meaning
+բուհ:բուհ # from EANC, didnt check meaning
+գյուղատնտ:գյուղատնտ # from EANC, didnt check meaning
+գյուղբաժին:գյուղբաժին # from EANC, didnt check meaning
+գյուղկոոպ:գյուղկոոպ # from EANC, didnt check meaning
+գր:գր # from EANC, didnt check meaning
+դեկտ:դեկտ # from EANC, didnt check meaning
+դր:դր # from EANC, didnt check meaning
+երաժշտ:երաժշտ # from EANC, didnt check meaning
+ինստ:ինստ # from EANC, didnt check meaning
+հր:հր # from EANC, didnt check meaning
+ունիվերմագ:ունիվերմագ # from EANC, didnt check meaning
+պետապ:պետապ # from EANC, didnt check meaning
+պետառ:պետառ # from EANC, didnt check meaning
+պրոֆ:պրոֆ # from EANC, didnt check meaning
+ԱՄՆ:ԱՄՆ
+
+LEXICON AbbreviationTitles
+#These are abbreivations for titles. They are not declinable
+պր:պր
+դոկտ:դոկտ
+հոգշ:հոգշ
+ՍՕ:ՍՕ
+քհնյ:քհնյ
+ԱԺ:ԱԺ
+արժ:արժ
+արք:արք
+գերշ:գերշ
+եպս:եպս
+ՆՍՕՏՏ:ՆՍՕՏՏ
+շրջ:շրջ
+սրբ:սրբ
+վրդ:վրդ
+տոքթ:տոքթ
+պրն:պրն
+աբղ:աբղ
+ընկ:ընկ
+ԺԱ:ԺԱ
+ԺԲ:ԺԲ
+կեդր:կեդր
+եղբ:եղբ
+սբ:սբ
+փրոֆ:փրոֆ
+պրոֆ
+
+PATTERN DigitNumbers
+Digit+ 
+Digit+ ([.]|[,]) Digit+
+
+LEXICON Digit
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+LEXICON StrandedAffixDefSchwa
+#This is when the definite suffix is added onto the number/abbreviation
+# We can't tell if the base is pronounced with a final vowel or not
+<def>:ը
+<def>:ն # Dir/LR in case the base has a pronounced vowel or pre-clitic
+LEXICON StrandedAffixDefEither
+#This is when the definite is added onto a stranded suffix
+# Here we can tell if the base ends in a vowel or not 
+<def>:{defն}
+<def>:ն # Dir/LR for pre-clitic forms
+LEXICON StrandedAffixPoss
+<px1sg>:ս
+<px1sg>:ըս # Dir/LR  -- in case of typos because EANC has this rule
+<px2sg>:դ
+<px2sg>:ըդ # Dir/LR  -- in case of typos because EANC has this rule
+LEXICON StrandedAffixCaseRegI
+<dat_gen>:ի
+LEXICON StrandedAffixCaseOblique
+<abl>:է # Dir/LR because of code-switching
+<abl>:ից 
+<ins>:ով
+<loc>:ում 
+LEXICON StrandedAffixCaseRegU
+<dat_gen>:ու 
+LEXICON StrandedAffixPL
+<pl>:ներ	
+<pl>:եր	# Dir/LR
+<pl>:յեր	# Dir/LR
+
